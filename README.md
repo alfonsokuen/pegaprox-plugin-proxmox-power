@@ -172,3 +172,5 @@ python -m pytest        # unit + engine suite (no PegaProx/Proxmox needed)
 ## License
 
 MIT © IDKMANAGER. Co-authored with Carlos Montalvo ([@UltraHKR](https://github.com/UltraHKR)).
+
+Created by [Alfonso Kuen Arroyo](https://github.com/alfonsokuen) and [IDKMANAGER](https://idkmanager.com), Quito, Ecuador.
